@@ -57,3 +57,9 @@ A walkthrough of message brokers and RabbitMQ — how producers, exchanges, and 
 | --- | --- | --- |
 | 20 | [Quorum Queues](docs/20-quorum-queues.md) | Durable, replicated queues using Raft consensus for high availability |
 | 21 | [Streams](docs/21-streams.md) | Append-only message logs with non-destructive consumption, replay, and retention policies |
+
+## Multi-Site
+
+| # | Topic | Description |
+| --- | --- | --- |
+| 22 | [Federation](docs/22-federation.md) | Forward messages between independent brokers or clusters across networks |

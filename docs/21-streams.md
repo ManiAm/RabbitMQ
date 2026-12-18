@@ -225,4 +225,4 @@ You can run the consumer again — it reads the same messages from the beginning
 
 ---
 
-[← Previous: Quorum Queues](20-quorum-queues.md)
+[← Previous: Quorum Queues](20-quorum-queues.md) | [Next: Federation →](22-federation.md)
