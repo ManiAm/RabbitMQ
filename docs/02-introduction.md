@@ -52,9 +52,7 @@ Once connected, messages flow through several RabbitMQ-specific components:
 | **Quorum Queue**  | Durable, replicated queue using Raft consensus           | Highly available and reliable messaging            |
 | **Stream**        | Durable, replicated, append-only message log             | Event streaming, high-throughput messaging, and replay |
 
-Unlike classic and quorum queues — where messages are removed after successful acknowledgment (or upon delivery in automatic acknowledgment mode) — streams use non-destructive consumption. Messages remain in the stream until removed according to a configured retention policy, such as maximum age or storage size. This allows multiple consumers to read the same messages independently and replay previously retained messages.
-
-> **Note:** Streams can be accessed through AMQP 0-9-1 and AMQP 1.0, not only the RabbitMQ Stream Protocol.
+The majority of this guide focuses on **classic queues**. [Quorum queues](20-quorum-queues.md) and [streams](21-streams.md) are covered in their respective chapters later in the series.
 
 
 ## Exchange Types
